@@ -7,7 +7,7 @@
 Not sure what to watch tonight? Describe your mood or pick a vibe, and let AI find your next movie.
 
 ---
-##Live demo- https://what-to-watch-frontend.vercel.app/
+## Live demo- https://what-to-watch-frontend.vercel.app/
 
 ## Screenshots
 ![homepage](/public/ss1.png)
