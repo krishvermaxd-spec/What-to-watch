@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@import "tailwindcss";
+
+:root {
+  --font-heading: 'Cormorant Garamond', serif;
+  --font-handwritten: 'Caveat', cursive;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-handwritten {
+  font-family: var(--font-handwritten);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+:root {
+  --font-typewriter: 'Special Elite', monospace;
+}
+
+.font-typewriter {
+  font-family: var(--font-typewriter);
+}
