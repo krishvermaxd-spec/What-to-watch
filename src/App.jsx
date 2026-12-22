@@ -14,7 +14,7 @@ const App = () => {
     setShowResults(true);
     setLoading(true);
     try {
-      const response = await fetch('http://localhost:5000/api/recommendations', {
+      const response = await fetch('https://what-to-watch-backend.vercel.app/api/recommendations', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
@@ -45,7 +45,7 @@ const App = () => {
 
   const testInterpretation = async () => {
     try {
-      const response = await fetch('http://localhost:5000/api/interpret', {
+      const response = await fetch('https://what-to-watch-backend.vercel.app/api/interpret', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
@@ -93,7 +93,7 @@ const App = () => {
 
   const testGemini = async () => {
     try {
-      const response = await fetch('http://localhost:5000/api/gemini-test', {
+      const response = await fetch('https://what-to-watch-backend.vercel.app/api/gemini-test', {
         method: 'POST'
       });
 
